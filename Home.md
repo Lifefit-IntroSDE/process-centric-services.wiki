@@ -18,7 +18,7 @@ Process centric services is a gateway for receiving requests and sending respons
    Accept: application/json  
    Content-Type: application/json  
    {    
-     "goalTarget":3000 
+     "goalTarget":3000  
    }
 
 6. POST /lifefit-pcs/{personId}/hp/{measureType}   HTTP/1.1  
