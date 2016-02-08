@@ -5,23 +5,23 @@ Process centric services is a gateway for receiving requests and sending respons
 1. GET /lifefit-pcs/person/{personId}   HTTP/1.1  
    Accept: application/json
 
-2. GET /lifefit-pcs/{email}/{password}   HTTP/1.1  
+2. GET /lifefit-pcs/person/{email}/{password}   HTTP/1.1  
    Accept: application/json
 
-3. GET /lifefit-pcs/{personId}/goal/status   HTTP/1.1  
+3. GET /lifefit-pcs/person/{personId}/goal/status   HTTP/1.1  
    Accept: application/json
 
-4. GET /lifefit-pcs/{personId}/measurehistory/{measureType}   HTTP/1.1  
+4. GET /lifefit-pcs/person/{personId}/measurehistory/{measureType}   HTTP/1.1  
    Accept: application/json
 
-5. PUT /lifefit-pcs/{personId}/goal/{measureType}   HTTP/1.1  
+5. PUT /lifefit-pcs/person/{personId}/goal/{measureType}   HTTP/1.1  
    Accept: application/json  
    Content-Type: application/json  
    {    
      "goalTarget":3000  
    }
 
-6. POST /lifefit-pcs/{personId}/hp/{measureType}   HTTP/1.1  
+6. POST /lifefit-pcs/person/{personId}/hp/{measureType}   HTTP/1.1  
    Accept: application/json  
    Content-Type: application/json  
    {  
